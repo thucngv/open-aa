@@ -13,6 +13,26 @@
 - 🚫 **No Google Play Services**: works on phones without Google services.
 - 🌍 **25+ languages**.
 
+## Screenshots
+
+Captured with the Android Auto Desktop Head Unit.
+
+### Dashboard
+
+![OpenAA dashboard with navigation shortcuts and media controls](screenshots/dashboard.png)
+
+### YouTube
+
+![YouTube running on the head unit](screenshots/youtube.png)
+
+### App launcher
+
+![OpenAA app launcher](screenshots/app-launcher.png)
+
+### Split screen
+
+![YouTube and Chrome displayed side by side](screenshots/split-screen.png)
+
 ## Requirements
 
 - A car or head unit with **Android Auto** support (built-in, or a compatible adapter).
