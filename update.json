@@ -1,0 +1,8 @@
+{
+  "versionCode": 4,
+  "versionName": "1.0.3",
+  "apkName": "openaa_release_arm64-v8a_v1.0.3.apk",
+  "sha256": "607c3d188ca31c7d5b7411e0d7964d1299f235de20a20c632d1dba59d7dc0ff0",
+  "notes": "Fix some bugs",
+  "releaseTag": "1.0.3"
+}
