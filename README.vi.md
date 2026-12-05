@@ -1,8 +1,8 @@
-# Open Android Auto
+# OpenAA
 
 [English](README.md) | **Tiếng Việt**
 
-**Open Android Auto (OpenAA)** là ứng dụng thay thế phần chạy trên điện thoại của Android Auto. Chỉ cần cài lên điện thoại Android, kết nối với xe hoặc màn hình có hỗ trợ Android Auto (qua cáp USB hoặc không dây) là có thể dùng các ứng dụng quen thuộc trên điện thoại ngay trên màn hình xe. Không cần Google Play Services.
+**OpenAA** là ứng dụng thay thế phần chạy trên điện thoại của Android Auto. Chỉ cần cài lên điện thoại Android, kết nối với xe hoặc màn hình có hỗ trợ Android Auto (qua cáp USB hoặc không dây) là có thể dùng các ứng dụng quen thuộc trên điện thoại ngay trên màn hình xe. Không cần Google Play Services.
 
 > **Lưu ý:** OpenAA là dự án độc lập, không liên kết, không được bảo trợ và không phải sản phẩm của Google. Android Auto là nhãn hiệu của Google LLC.
 >
@@ -94,3 +94,4 @@ Hướng dẫn chi tiết: [GOFA-HUD.vi.md](GOFA-HUD.vi.md) · Tài liệu GOFA:
 - Trên một số điện thoại (Xiaomi, Oppo, Vivo, Huawei…), hãy cho phép **tự khởi động** và tắt **tối ưu hoá pin** cho OpenAA để giữ kết nối khi chạy nền.
 - Nếu màn hình xe vẫn đen, hãy rút cáp, đóng OpenAA rồi thử lại.
 - Âm thanh của một số ứng dụng có thể cần Shizuku hoặc quyền chia sẻ màn hình.
+- Nếu cắm USB vào xe mà Shizuku bị ngắt, hãy vào **Tuỳ chọn nhà phát triển → Cấu hình USB mặc định** và chọn **Không truyền dữ liệu** (chỉ sạc), rồi bật lại Shizuku.
