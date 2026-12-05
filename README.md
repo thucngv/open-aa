@@ -83,3 +83,4 @@ Video search needs an internet connection.
 - On some phones (Xiaomi, Oppo, Vivo, Huawei…), allow **autostart** and turn off **battery optimization** for OpenAA so the connection stays alive in the background.
 - If the car screen stays black, unplug the cable, close OpenAA and try again.
 - Car audio for some apps may require Shizuku or screen-sharing permission.
+- If Shizuku stops when you plug the phone into the car over USB, open **Developer options → Default USB configuration** and choose **No data transfer** (charging only), then start Shizuku again.
