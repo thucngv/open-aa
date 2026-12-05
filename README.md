@@ -1,8 +1,8 @@
-# Open Android Auto
+# OpenAA
 
 **English** | [Tiếng Việt](README.vi.md)
 
-**Open Android Auto (OpenAA)** is an alternative to the phone side of Android Auto. Install it on your Android phone, connect it to a car or head unit that supports Android Auto (USB or wireless), and use your regular phone apps on the car screen. No Google Play Services required.
+**OpenAA** is an alternative to the phone side of Android Auto. Install it on your Android phone, connect it to a car or head unit that supports Android Auto (USB or wireless), and use your regular phone apps on the car screen. No Google Play Services required.
 
 > **Disclaimer:** OpenAA is an independent project. It is not affiliated with, endorsed by, or a product of Google. Android Auto is a trademark of Google LLC.
 
