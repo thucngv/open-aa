@@ -1,6 +1,6 @@
 # OpenAA
 
-[English](README.md) | **Tiếng Việt**
+[English](README.md) | **Tiếng Việt** | [中文](README.zh.md)
 
 **OpenAA** là ứng dụng thay thế phần chạy trên điện thoại của Android Auto. Chỉ cần cài lên điện thoại Android, kết nối với xe hoặc màn hình có hỗ trợ Android Auto (qua cáp USB hoặc không dây) là có thể dùng các ứng dụng quen thuộc trên điện thoại ngay trên màn hình xe. Không cần Google Play Services.
 
@@ -13,7 +13,7 @@
 - 🔌 **Có dây và không dây**: kết nối qua cáp USB, hoặc không dây qua Bluetooth + Wi-Fi.
 - 📱 **Ứng dụng điện thoại trên màn hình xe**: chạy các ứng dụng Android thông thường trên màn hình xe và điều khiển bằng cảm ứng.
 - 🔊 **Âm thanh qua loa xe**: nhạc, chỉ đường và cuộc gọi phát qua loa xe.
-- 🎙️ **Trợ lý giọng nói**: mở ứng dụng, phát nhạc hoặc tìm video YouTube bằng giọng nói (tiếng Anh và tiếng Việt).
+- 🎙️ **Trợ lý giọng nói**: mở ứng dụng, phát nhạc hoặc tìm video YouTube bằng giọng nói (tiếng Anh, tiếng Việt và tiếng Trung phổ thông).
 - 🛣️ **Bong bóng GOFA**: hiện tốc độ, tốc độ giới hạn, biển báo và camera giao thông từ GOFA (qua HUD ESP32) ngay trên màn hình xe.
 - 🚫 **Không cần Google Play Services**: chạy được trên điện thoại không có dịch vụ Google.
 - 🌍 **Hơn 25 ngôn ngữ**.

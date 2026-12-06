@@ -1,6 +1,6 @@
 # OpenAA
 
-**English** | [Tiếng Việt](README.vi.md)
+**English** | [Tiếng Việt](README.vi.md) | [中文](README.zh.md)
 
 **OpenAA** is an alternative to the phone side of Android Auto. Install it on your Android phone, connect it to a car or head unit that supports Android Auto (USB or wireless), and use your regular phone apps on the car screen. No Google Play Services required.
 
@@ -11,7 +11,7 @@
 - 🔌 **Wired and wireless**: connect over USB, or wirelessly via Bluetooth + Wi-Fi.
 - 📱 **Phone apps on the car screen**: run normal Android apps on the car display and control them by touch.
 - 🔊 **Car audio**: music, navigation and calls play through the car speakers.
-- 🎙️ **Voice assistant**: open apps, play music or find YouTube videos by voice (English & Vietnamese).
+- 🎙️ **Voice assistant**: open apps, play music or find YouTube videos by voice (English, Vietnamese & Mandarin Chinese).
 - 🚫 **No Google Play Services**: works on phones without Google services.
 - 🌍 **25+ languages**.
 
