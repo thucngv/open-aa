@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.5",
-  "apkName": "openaa_release_arm64-v8a_v1.0.5.apk",
-  "sha256": "f75e5b3d275896ea141c928e76e4054174e473fcdac7199b88d7267ce9387273",
-  "notes": "Support 中文",
-  "releaseTag": "1.0.5"
+  "versionCode": 7,
+  "versionName": "1.0.6",
+  "apkName": "openaa_release_arm64-v8a_v1.0.6.apk",
+  "sha256": "ba271ed54947c130b1efd2d3245b8b12f02a0c55e45ada325a91f0a9cac78af0",
+  "notes": "Support pinyin keyboard",
+  "releaseTag": "1.0.6"
 }
