@@ -39,6 +39,7 @@ Captured with the Android Auto Desktop Head Unit.
 
 - A car or head unit with **Android Auto** support (built-in, or a compatible adapter).
 - An Android phone running **Android 11 or newer** (ARM64).
+  - On **Android 12 and older**, phone apps show on the car screen only while the phone screen is on and unlocked.
 - [Shizuku](https://shizuku.rikka.app/) installed and running, to show phone apps on the car screen.
 - For wireless: Bluetooth and Wi-Fi on both the phone and the car.
 

@@ -42,6 +42,7 @@ Chụp bằng Android Auto Desktop Head Unit.
 
 - Xe hoặc màn hình có hỗ trợ **Android Auto** (tích hợp sẵn hoặc qua bộ chuyển đổi tương thích).
 - Điện thoại Android chạy **Android 11 trở lên** (ARM64).
+  - Trên **Android 12 trở xuống**, ứng dụng điện thoại chỉ hiển thị trên màn hình xe khi màn hình điện thoại vẫn sáng và không bị khóa.
 - Đã cài và chạy [Shizuku](https://shizuku.rikka.app/) để hiển thị ứng dụng điện thoại trên màn hình xe.
 - Với kết nối không dây: cả điện thoại và xe đều cần Bluetooth và Wi-Fi.
 
