@@ -12,6 +12,7 @@
 - 📱 **Phone apps on the car screen**: run normal Android apps on the car display and control them by touch.
 - 🔊 **Car audio**: music, navigation and calls play through the car speakers.
 - 🎙️ **Voice assistant**: open apps, play music or find YouTube videos by voice (English, Vietnamese & Mandarin Chinese).
+- 🔓 **No root, no Shizuku**: built-in ADB system access. Pair once with Wireless debugging and OpenAA tries to reconnect by itself (depends on the phone).
 - 🚫 **No Google Play Services**: works on phones without Google services.
 - 🌍 **25+ languages**.
 
@@ -40,7 +41,7 @@ Captured with the Android Auto Desktop Head Unit.
 - A car or head unit with **Android Auto** support (built-in, or a compatible adapter).
 - An Android phone running **Android 11 or newer** (ARM64).
   - On **Android 12 and older**, phone apps show on the car screen only while the phone screen is on and unlocked.
-- [Shizuku](https://shizuku.rikka.app/) installed and running, to show phone apps on the car screen.
+- **Developer options** turned on, to pair OpenAA once with **Wireless debugging** (Wi-Fi needed while pairing). This is needed to show phone apps on the car screen.
 - For wireless: Bluetooth and Wi-Fi on both the phone and the car.
 
 ## Installation
@@ -50,6 +51,20 @@ Captured with the Android Auto Desktop Head Unit.
 3. Open OpenAA and follow the setup screens to grant the required permissions.
 
 ## Usage
+
+### System access (one-time setup)
+
+OpenAA uses a built-in ADB connection to show phone apps on the car screen. No root, Shizuku or computer needed.
+
+1. Turn on **Developer options** (**About phone** → tap **Build number** 7 times).
+2. Connect to Wi-Fi. In OpenAA, open **System access** → **Open Wireless debugging** and turn it on.
+3. Tap **Pair device with pairing code** and enter the six-digit code in **OpenAA's notification** (allow notifications if asked).
+
+**Wi-Fi:** needed only for the first pairing. Any network works, even without Internet. No Wi-Fi nearby? Connect to a hotspot from a second phone (no mobile data needed).
+
+**Afterwards:** OpenAA tries to turn Wireless debugging back on and reconnect by itself, even after a restart. **This depends on the phone:** it usually works on Wi-Fi (including the car's Wi-Fi in wireless mode), while without Wi-Fi it works only on some ROMs. If it doesn't reconnect, connect to Wi-Fi and turn on Wireless debugging manually.
+
+**Or start from a computer:** turn on USB debugging, connect to a computer and run the command OpenAA shows. Repeat after every phone restart.
 
 ### USB connection
 
@@ -65,7 +80,7 @@ Captured with the Android Auto Desktop Head Unit.
 
 ### Phone apps on the car screen
 
-1. Install and start [Shizuku](https://shizuku.rikka.app/), then grant OpenAA access in Shizuku.
+1. Set up **System access** (see above).
 2. In OpenAA, choose which apps appear on the car screen.
 3. When connected, tap an app in the car's app grid to open it.
 
@@ -83,5 +98,5 @@ Video search needs an internet connection.
 
 - On some phones (Xiaomi, Oppo, Vivo, Huawei…), allow **autostart** and turn off **battery optimization** for OpenAA so the connection stays alive in the background.
 - If the car screen stays black, unplug the cable, close OpenAA and try again.
-- Car audio for some apps may require Shizuku or screen-sharing permission.
-- If Shizuku stops when you plug the phone into the car over USB, open **Developer options → Default USB configuration** and choose **No data transfer** (charging only), then start Shizuku again.
+- Car audio for some apps may require system access or screen-sharing permission.
+- On some phones, plugging into the car over USB briefly drops system access. If it was paired with Wireless debugging, OpenAA tries to reconnect by itself. If it keeps dropping, open **Developer options → Default USB configuration** and choose **No data transfer** (charging only).
