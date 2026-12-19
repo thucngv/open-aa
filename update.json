@@ -2,7 +2,7 @@
   "versionCode": 8,
   "versionName": "1.0.7",
   "apkName": "openaa_release_arm64-v8a_v1.0.7.apk",
-  "sha256": "5cd05e28568ce850f99dbdf1488cba507b4735131cd3e8aa6c15eb76c63bc9ca",
+  "sha256": "00d343504e6f344ac14759bb19aa4adfa0176545b801b8e29d8a7bcf05218920",
   "notes": "Remove Shizuku, add internal ADB, fixsome bugs",
   "releaseTag": "1.0.7"
 }
