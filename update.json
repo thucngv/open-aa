@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "1.0.6",
-  "apkName": "openaa_release_arm64-v8a_v1.0.6.apk",
-  "sha256": "ba271ed54947c130b1efd2d3245b8b12f02a0c55e45ada325a91f0a9cac78af0",
-  "notes": "Support pinyin keyboard",
-  "releaseTag": "1.0.6"
+  "versionCode": 8,
+  "versionName": "1.0.7",
+  "apkName": "openaa_release_arm64-v8a_v1.0.7.apk",
+  "sha256": "5cd05e28568ce850f99dbdf1488cba507b4735131cd3e8aa6c15eb76c63bc9ca",
+  "notes": "Remove Shizuku, add internal ADB, fixsome bugs",
+  "releaseTag": "1.0.7"
 }
