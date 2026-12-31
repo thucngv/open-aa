@@ -2,7 +2,7 @@
   "versionCode": 9,
   "versionName": "1.0.8",
   "apkName": "openaa_release_arm64-v8a_v1.0.8.apk",
-  "sha256": "71092d8d7afc7a059e8f3c87c29d68df8383ea7c253ab6f57762b000aa4455cf",
-  "notes": "Add touchscreen calibration, improve touch accuracy, and show a notice when the phone blocks touch",
+  "sha256": "2694040fb9109c8b9a7940497955b3fe3c258ea0c90fb5a4993e0cbe1e45a3da",
+  "notes": "Fix music not resuming after navigation prompts, fix misaligned touch, add touch calibration",
   "releaseTag": "1.0.8"
 }
