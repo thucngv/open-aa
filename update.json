@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "1.0.7",
-  "apkName": "openaa_release_arm64-v8a_v1.0.7.apk",
-  "sha256": "da502d08da4c548385689bc5964c0822dbd77560d91e68968d9765d5e5e0ae8a",
-  "notes": "Remove Shizuku, add internal ADB, fixsome bugs",
-  "releaseTag": "1.0.7"
+  "versionCode": 9,
+  "versionName": "1.0.8",
+  "apkName": "openaa_release_arm64-v8a_v1.0.8.apk",
+  "sha256": "71092d8d7afc7a059e8f3c87c29d68df8383ea7c253ab6f57762b000aa4455cf",
+  "notes": "Add touchscreen calibration, improve touch accuracy, and show a notice when the phone blocks touch",
+  "releaseTag": "1.0.8"
 }
